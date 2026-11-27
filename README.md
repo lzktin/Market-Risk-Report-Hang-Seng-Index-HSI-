@@ -33,12 +33,12 @@ df, returns
      2016-01-07    20333.339844
      2016-01-08    20453.710938
                        ...     
-     2026-11-19    22841.619141
      2026-11-20    22410.800781
      2026-11-23    22383.740234
      2026-11-24    22219.650391
      2026-11-25    21966.009766
-     Name: ^HSI, Length: 2681, dtype: float64,
+     2026-11-26    22226.880859
+     Name: ^HSI, Length: 2682, dtype: float64,
      Date
      2016-01-05   -0.006489
      2016-01-06   -0.009812
@@ -46,12 +46,12 @@ df, returns
      2016-01-08    0.005920
      2016-01-11   -0.027634
                      ...   
-     2026-11-19   -0.019452
      2026-11-20   -0.018861
      2026-11-23   -0.001207
      2026-11-24   -0.007331
      2026-11-25   -0.011415
-     Name: ^HSI, Length: 2680, dtype: float64)
+     2026-11-26    0.011876
+     Name: ^HSI, Length: 2681, dtype: float64)
 
 
 
@@ -100,11 +100,11 @@ summary
   <tbody>
     <tr>
       <th>0</th>
-      <td>0.000106</td>
-      <td>0.013741</td>
+      <td>0.00011</td>
+      <td>0.01374</td>
       <td>-0.132233</td>
       <td>0.090818</td>
-      <td>2680</td>
+      <td>2681</td>
     </tr>
   </tbody>
 </table>
@@ -176,13 +176,13 @@ pd.DataFrame({
       <th>0</th>
       <td>Historical</td>
       <td>0.95</td>
-      <td>-0.020969</td>
+      <td>-0.020965</td>
     </tr>
     <tr>
       <th>1</th>
       <td>Historical</td>
       <td>0.99</td>
-      <td>-0.033924</td>
+      <td>-0.033921</td>
     </tr>
   </tbody>
 </table>
@@ -238,13 +238,13 @@ pd.DataFrame({
       <th>0</th>
       <td>Parametric (Normal)</td>
       <td>0.95</td>
-      <td>-0.022496</td>
+      <td>-0.022491</td>
     </tr>
     <tr>
       <th>1</th>
       <td>Parametric (Normal)</td>
       <td>0.99</td>
-      <td>-0.031861</td>
+      <td>-0.031855</td>
     </tr>
   </tbody>
 </table>
@@ -289,13 +289,13 @@ compare_var
   <tbody>
     <tr>
       <th>0</th>
-      <td>-0.020969</td>
-      <td>-0.022496</td>
+      <td>-0.020965</td>
+      <td>-0.022491</td>
     </tr>
     <tr>
       <th>1</th>
-      <td>-0.033924</td>
-      <td>-0.031861</td>
+      <td>-0.033921</td>
+      <td>-0.031855</td>
     </tr>
   </tbody>
 </table>
@@ -355,11 +355,11 @@ pd.DataFrame({
     <tr>
       <th>0</th>
       <td>Historical 95% (constant)</td>
-      <td>-0.020969</td>
+      <td>-0.020965</td>
+      <td>0.050354</td>
       <td>0.05</td>
-      <td>0.05</td>
-      <td>134</td>
-      <td>2680</td>
+      <td>135</td>
+      <td>2681</td>
     </tr>
   </tbody>
 </table>
@@ -417,11 +417,11 @@ pd.DataFrame({
     <tr>
       <th>0</th>
       <td>Historical 99% (constant)</td>
-      <td>-0.033924</td>
-      <td>0.010075</td>
+      <td>-0.033921</td>
+      <td>0.010071</td>
       <td>0.01</td>
       <td>27</td>
-      <td>2680</td>
+      <td>2681</td>
     </tr>
   </tbody>
 </table>
@@ -479,11 +479,11 @@ pd.DataFrame({
     <tr>
       <th>0</th>
       <td>Parametric 95% (constant)</td>
-      <td>-0.022496</td>
-      <td>0.03806</td>
+      <td>-0.022491</td>
+      <td>0.038046</td>
       <td>0.05</td>
       <td>102</td>
-      <td>2680</td>
+      <td>2681</td>
     </tr>
   </tbody>
 </table>
@@ -541,11 +541,11 @@ pd.DataFrame({
     <tr>
       <th>0</th>
       <td>Parametric 99% (constant)</td>
-      <td>-0.031861</td>
-      <td>0.012313</td>
+      <td>-0.031855</td>
+      <td>0.012309</td>
       <td>0.01</td>
       <td>33</td>
-      <td>2680</td>
+      <td>2681</td>
     </tr>
   </tbody>
 </table>
@@ -603,7 +603,7 @@ tail_stats
     <tr>
       <th>0</th>
       <td>0.01</td>
-      <td>-0.033924</td>
+      <td>-0.033921</td>
       <td>-0.04744</td>
       <td>-0.132233</td>
       <td>27</td>
@@ -917,12 +917,12 @@ report
     <tr>
       <th>0</th>
       <td>Historical VaR 95%</td>
-      <td>-20968.791333</td>
+      <td>-20964.905333</td>
     </tr>
     <tr>
       <th>1</th>
       <td>Parametric VaR 95% (Assuming Normal)</td>
-      <td>-22496.461012</td>
+      <td>-22490.946765</td>
     </tr>
     <tr>
       <th>2</th>

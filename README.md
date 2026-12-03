@@ -33,12 +33,12 @@ df, returns
      2016-01-07    20333.339844
      2016-01-08    20453.710938
                        ...     
-     2026-11-26    22226.880859
      2026-11-27    22694.769531
      2026-11-30    22902.429688
      2026-12-01    22800.890625
-     2026-12-02    22617.189453
-     Name: ^HSI, Length: 2686, dtype: float64,
+     2026-12-02    22663.349609
+     2026-12-03    22536.619141
+     Name: ^HSI, Length: 2687, dtype: float64,
      Date
      2016-01-05   -0.006489
      2016-01-06   -0.009812
@@ -46,12 +46,12 @@ df, returns
      2016-01-08    0.005920
      2016-01-11   -0.027634
                      ...   
-     2026-11-26    0.011876
      2026-11-27    0.021051
      2026-11-30    0.009150
      2026-12-01   -0.004434
-     2026-12-02   -0.008057
-     Name: ^HSI, Length: 2685, dtype: float64)
+     2026-12-02   -0.006032
+     2026-12-03   -0.005592
+     Name: ^HSI, Length: 2686, dtype: float64)
 
 
 
@@ -100,11 +100,11 @@ summary
   <tbody>
     <tr>
       <th>0</th>
-      <td>0.000116</td>
-      <td>0.013738</td>
+      <td>0.000115</td>
+      <td>0.013736</td>
       <td>-0.132233</td>
       <td>0.090818</td>
-      <td>2685</td>
+      <td>2686</td>
     </tr>
   </tbody>
 </table>
@@ -176,13 +176,13 @@ pd.DataFrame({
       <th>0</th>
       <td>Historical</td>
       <td>0.95</td>
-      <td>-0.020953</td>
+      <td>-0.020950</td>
     </tr>
     <tr>
       <th>1</th>
       <td>Historical</td>
       <td>0.99</td>
-      <td>-0.033911</td>
+      <td>-0.033909</td>
     </tr>
   </tbody>
 </table>
@@ -238,13 +238,13 @@ pd.DataFrame({
       <th>0</th>
       <td>Parametric (Normal)</td>
       <td>0.95</td>
-      <td>-0.022481</td>
+      <td>-0.022478</td>
     </tr>
     <tr>
       <th>1</th>
       <td>Parametric (Normal)</td>
       <td>0.99</td>
-      <td>-0.031844</td>
+      <td>-0.031839</td>
     </tr>
   </tbody>
 </table>
@@ -289,13 +289,13 @@ compare_var
   <tbody>
     <tr>
       <th>0</th>
-      <td>-0.020953</td>
-      <td>-0.022481</td>
+      <td>-0.020950</td>
+      <td>-0.022478</td>
     </tr>
     <tr>
       <th>1</th>
-      <td>-0.033911</td>
-      <td>-0.031844</td>
+      <td>-0.033909</td>
+      <td>-0.031839</td>
     </tr>
   </tbody>
 </table>
@@ -355,11 +355,11 @@ pd.DataFrame({
     <tr>
       <th>0</th>
       <td>Historical 95% (constant)</td>
-      <td>-0.020953</td>
-      <td>0.050279</td>
+      <td>-0.02095</td>
+      <td>0.050261</td>
       <td>0.05</td>
       <td>135</td>
-      <td>2685</td>
+      <td>2686</td>
     </tr>
   </tbody>
 </table>
@@ -417,11 +417,11 @@ pd.DataFrame({
     <tr>
       <th>0</th>
       <td>Historical 99% (constant)</td>
-      <td>-0.033911</td>
-      <td>0.010056</td>
+      <td>-0.033909</td>
+      <td>0.010052</td>
       <td>0.01</td>
       <td>27</td>
-      <td>2685</td>
+      <td>2686</td>
     </tr>
   </tbody>
 </table>
@@ -479,11 +479,11 @@ pd.DataFrame({
     <tr>
       <th>0</th>
       <td>Parametric 95% (constant)</td>
-      <td>-0.022481</td>
-      <td>0.037989</td>
+      <td>-0.022478</td>
+      <td>0.037975</td>
       <td>0.05</td>
       <td>102</td>
-      <td>2685</td>
+      <td>2686</td>
     </tr>
   </tbody>
 </table>
@@ -541,11 +541,11 @@ pd.DataFrame({
     <tr>
       <th>0</th>
       <td>Parametric 99% (constant)</td>
-      <td>-0.031844</td>
-      <td>0.012291</td>
+      <td>-0.031839</td>
+      <td>0.012286</td>
       <td>0.01</td>
       <td>33</td>
-      <td>2685</td>
+      <td>2686</td>
     </tr>
   </tbody>
 </table>
@@ -603,7 +603,7 @@ tail_stats
     <tr>
       <th>0</th>
       <td>0.01</td>
-      <td>-0.033911</td>
+      <td>-0.033909</td>
       <td>-0.04744</td>
       <td>-0.132233</td>
       <td>27</td>
@@ -917,12 +917,12 @@ report
     <tr>
       <th>0</th>
       <td>Historical VaR 95%</td>
-      <td>-20953.268353</td>
+      <td>-20950.359108</td>
     </tr>
     <tr>
       <th>1</th>
       <td>Parametric VaR 95% (Assuming Normal)</td>
-      <td>-22481.219793</td>
+      <td>-22478.462708</td>
     </tr>
     <tr>
       <th>2</th>

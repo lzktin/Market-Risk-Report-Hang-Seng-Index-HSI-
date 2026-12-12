@@ -37,7 +37,7 @@ df, returns
      2026-12-07    22351.859375
      2026-12-08    22552.779297
      2026-12-09    22443.289062
-     2026-12-11    21993.080078
+     2026-12-10    22424.429688
      Name: ^HSI, Length: 2692, dtype: float64,
      Date
      2016-01-05   -0.006489
@@ -50,7 +50,7 @@ df, returns
      2026-12-07    0.003562
      2026-12-08    0.008989
      2026-12-09   -0.004855
-     2026-12-11   -0.020060
+     2026-12-10   -0.000840
      Name: ^HSI, Length: 2691, dtype: float64)
 
 
@@ -100,8 +100,8 @@ summary
   <tbody>
     <tr>
       <th>0</th>
-      <td>0.000106</td>
-      <td>0.013732</td>
+      <td>0.000113</td>
+      <td>0.013727</td>
       <td>-0.132233</td>
       <td>0.090818</td>
       <td>2691</td>
@@ -238,13 +238,13 @@ pd.DataFrame({
       <th>0</th>
       <td>Parametric (Normal)</td>
       <td>0.95</td>
-      <td>-0.022481</td>
+      <td>-0.022465</td>
     </tr>
     <tr>
       <th>1</th>
       <td>Parametric (Normal)</td>
       <td>0.99</td>
-      <td>-0.031840</td>
+      <td>-0.031820</td>
     </tr>
   </tbody>
 </table>
@@ -290,12 +290,12 @@ compare_var
     <tr>
       <th>0</th>
       <td>-0.020936</td>
-      <td>-0.022481</td>
+      <td>-0.022465</td>
     </tr>
     <tr>
       <th>1</th>
       <td>-0.033896</td>
-      <td>-0.031840</td>
+      <td>-0.031820</td>
     </tr>
   </tbody>
 </table>
@@ -479,7 +479,7 @@ pd.DataFrame({
     <tr>
       <th>0</th>
       <td>Parametric 95% (constant)</td>
-      <td>-0.022481</td>
+      <td>-0.022465</td>
       <td>0.037904</td>
       <td>0.05</td>
       <td>102</td>
@@ -541,7 +541,7 @@ pd.DataFrame({
     <tr>
       <th>0</th>
       <td>Parametric 99% (constant)</td>
-      <td>-0.03184</td>
+      <td>-0.03182</td>
       <td>0.012263</td>
       <td>0.01</td>
       <td>33</td>
@@ -922,7 +922,7 @@ report
     <tr>
       <th>1</th>
       <td>Parametric VaR 95% (Assuming Normal)</td>
-      <td>-22481.365699</td>
+      <td>-22465.184679</td>
     </tr>
     <tr>
       <th>2</th>

@@ -33,12 +33,12 @@ df, returns
      2016-01-07    20333.339844
      2016-01-08    20453.710938
                        ...     
-     2026-12-17    21872.669922
      2026-12-18    22006.640625
      2026-12-21    22214.800781
      2026-12-22    22230.679688
      2026-12-23    22593.490234
-     Name: ^HSI, Length: 2701, dtype: float64,
+     2026-12-24    22697.410156
+     Name: ^HSI, Length: 2702, dtype: float64,
      Date
      2016-01-05   -0.006489
      2016-01-06   -0.009812
@@ -46,12 +46,12 @@ df, returns
      2016-01-08    0.005920
      2016-01-11   -0.027634
                      ...   
-     2026-12-17   -0.003832
      2026-12-18    0.006125
      2026-12-21    0.009459
      2026-12-22    0.000715
      2026-12-23    0.016320
-     Name: ^HSI, Length: 2700, dtype: float64)
+     2026-12-24    0.004600
+     Name: ^HSI, Length: 2701, dtype: float64)
 
 
 
@@ -100,11 +100,11 @@ summary
   <tbody>
     <tr>
       <th>0</th>
-      <td>0.000116</td>
-      <td>0.013712</td>
+      <td>0.000117</td>
+      <td>0.01371</td>
       <td>-0.132233</td>
       <td>0.090818</td>
-      <td>2700</td>
+      <td>2701</td>
     </tr>
   </tbody>
 </table>
@@ -176,13 +176,13 @@ pd.DataFrame({
       <th>0</th>
       <td>Historical</td>
       <td>0.95</td>
-      <td>-0.020910</td>
+      <td>-0.020907</td>
     </tr>
     <tr>
       <th>1</th>
       <td>Historical</td>
       <td>0.99</td>
-      <td>-0.033874</td>
+      <td>-0.033871</td>
     </tr>
   </tbody>
 </table>
@@ -238,13 +238,13 @@ pd.DataFrame({
       <th>0</th>
       <td>Parametric (Normal)</td>
       <td>0.95</td>
-      <td>-0.022439</td>
+      <td>-0.022434</td>
     </tr>
     <tr>
       <th>1</th>
       <td>Parametric (Normal)</td>
       <td>0.99</td>
-      <td>-0.031784</td>
+      <td>-0.031777</td>
     </tr>
   </tbody>
 </table>
@@ -289,13 +289,13 @@ compare_var
   <tbody>
     <tr>
       <th>0</th>
-      <td>-0.020910</td>
-      <td>-0.022439</td>
+      <td>-0.020907</td>
+      <td>-0.022434</td>
     </tr>
     <tr>
       <th>1</th>
-      <td>-0.033874</td>
-      <td>-0.031784</td>
+      <td>-0.033871</td>
+      <td>-0.031777</td>
     </tr>
   </tbody>
 </table>
@@ -355,11 +355,11 @@ pd.DataFrame({
     <tr>
       <th>0</th>
       <td>Historical 95% (constant)</td>
-      <td>-0.02091</td>
+      <td>-0.020907</td>
+      <td>0.050352</td>
       <td>0.05</td>
-      <td>0.05</td>
-      <td>135</td>
-      <td>2700</td>
+      <td>136</td>
+      <td>2701</td>
     </tr>
   </tbody>
 </table>
@@ -417,11 +417,11 @@ pd.DataFrame({
     <tr>
       <th>0</th>
       <td>Historical 99% (constant)</td>
-      <td>-0.033874</td>
+      <td>-0.033871</td>
+      <td>0.010367</td>
       <td>0.01</td>
-      <td>0.01</td>
-      <td>27</td>
-      <td>2700</td>
+      <td>28</td>
+      <td>2701</td>
     </tr>
   </tbody>
 </table>
@@ -479,11 +479,11 @@ pd.DataFrame({
     <tr>
       <th>0</th>
       <td>Parametric 95% (constant)</td>
-      <td>-0.022439</td>
-      <td>0.037778</td>
+      <td>-0.022434</td>
+      <td>0.037764</td>
       <td>0.05</td>
       <td>102</td>
-      <td>2700</td>
+      <td>2701</td>
     </tr>
   </tbody>
 </table>
@@ -541,11 +541,11 @@ pd.DataFrame({
     <tr>
       <th>0</th>
       <td>Parametric 99% (constant)</td>
-      <td>-0.031784</td>
-      <td>0.012222</td>
+      <td>-0.031777</td>
+      <td>0.012218</td>
       <td>0.01</td>
       <td>33</td>
-      <td>2700</td>
+      <td>2701</td>
     </tr>
   </tbody>
 </table>
@@ -603,10 +603,10 @@ tail_stats
     <tr>
       <th>0</th>
       <td>0.01</td>
-      <td>-0.033874</td>
-      <td>-0.04744</td>
+      <td>-0.033871</td>
+      <td>-0.046956</td>
       <td>-0.132233</td>
-      <td>27</td>
+      <td>28</td>
     </tr>
   </tbody>
 </table>
@@ -917,17 +917,17 @@ report
     <tr>
       <th>0</th>
       <td>Historical VaR 95%</td>
-      <td>-20909.629678</td>
+      <td>-20906.720433</td>
     </tr>
     <tr>
       <th>1</th>
       <td>Parametric VaR 95% (Assuming Normal)</td>
-      <td>-22439.436105</td>
+      <td>-22434.045286</td>
     </tr>
     <tr>
       <th>2</th>
       <td>Tail Loss (worst 1%) avg</td>
-      <td>-47440.430335</td>
+      <td>-46955.811913</td>
     </tr>
     <tr>
       <th>3</th>
